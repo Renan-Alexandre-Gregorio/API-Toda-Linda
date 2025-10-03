@@ -1,0 +1,6 @@
+@API_TodaLinda_HostAddress = http://localhost:5168
+
+GET {{API_TodaLinda_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
